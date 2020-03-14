@@ -10,7 +10,6 @@ The main VB6 project is `prj.vbp`.  You can either double click on this from a f
 
 Some things you will want to do to help you get started...
 
-- Project Configuration (do this first)
-    - Follow [Configuration Guide](https://github.com/bhoogter/VB6TocSharp/wiki/Configuration)
-- File Linting (Recommended, but optional)
-    - [Linter Module](https://github.com/bhoogter/VB6TocSharp/wiki/Linter)
+- [Project Configuration](https://github.com/bhoogter/VB6TocSharp/wiki/Configuration) (do this first)
+- [File Linting](https://github.com/bhoogter/VB6TocSharp/wiki/Linter) (Recommended, but optional)
+
