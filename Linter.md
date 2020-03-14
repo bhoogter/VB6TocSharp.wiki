@@ -12,11 +12,15 @@ If you want to configure the linter, you can configure individual rules in the f
 
 ## Manual Linting
 
-The simplest way to use the linter is the manual way.  The GUI is mostly for visibility.
+The preferred way to use the linter is from the Immediate window.
 
 To manually lint a file, in the Immediate window from the converter project, type:
 
 > `?LintFile("C:\path\to\yourfile.frm")`
+
+This will output lint messages only to a message box.  To output results to the Immediate Window, try
+
+> `?LintFile("C:\path\to\yourfile.frm", ".")`
 
 To lint an entire folder, type:
 
