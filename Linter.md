@@ -6,7 +6,7 @@ Linting the code will help you spot issues that may slow down your conversion.  
 
 In general, the code converter should run without it, but some rules, such as the `WITH` handling, are often better handled in the native code, rather than letting these things migrate to C# and trying to introduce a temp variable name "on the fly".
 
-## Linter Configuration
+## Rule Customization
 
 If you want to configure the linter, you can configure individual rules in the file `modLinter.LintAbbr()`, and follow the instructions in the comment there.  Ultimately, if the function return `""`, the rule is ignored.
 
@@ -31,6 +31,6 @@ Additionally, you can lint individual types with:
 - `?LintForms`
 - `?LintClasses`
 
-## Config
+## Project Config
 
 Be sure to Configure your project first.  Even when running from the Immediate Window, the configuration should be respected.
