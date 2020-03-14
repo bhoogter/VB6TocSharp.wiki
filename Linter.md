@@ -49,11 +49,11 @@ Additionally, you can lint individual types with:
 
 Why should you lint your code?  Why spend what could be considerable effort for no ultimate change?  Here are some reasons...
 
-    - It may take some time to lint your code, but consider this.  VB6 did not require variable type declarations.  Neither does C#, technically.  But, would you rather have your C# code litered with `dynamic` variables, where things weren't typed in VB6 (and hence used `variant` types everywhere), or would you like to make a maintainable, durable codebase, free from a bunch of unnecessary type-casts and work-arounds, just because you wanted to save some startup time.
-    - Additionally, you might not like to have to specify `ByVal` on all the variables everywhere, but do you really want to have a bunch of pass-by-ref calls in C#, where it was easy to simply be lazier in your VB6 code?
-    - Yes, it does take time, but it is worth it.
-    - The good thing about this is, no matter what upgrade path you pursue, this will make any upgrade easier, in the long run.
-    - Linting your existing VB6 code *shouldn't* break your existing code.  Be careful.  Go slowly.  But, in the end, you code should behave identically as to pre-linting.
+- It may take some time to lint your code, but consider this.  VB6 did not require variable type declarations.  Neither does C#, technically.  But, would you rather have your C# code litered with `dynamic` variables, where things weren't typed in VB6 (and hence used `variant` types everywhere), or would you like to make a maintainable, durable codebase, free from a bunch of unnecessary type-casts and work-arounds, just because you wanted to save some startup time.
+- Additionally, you might not like to have to specify `ByVal` on all the variables everywhere, but do you really want to have a bunch of pass-by-ref calls in C#, where it was easy to simply be lazier in your VB6 code?
+- Yes, it does take time, but it is worth it.
+- The good thing about this is, no matter what upgrade path you pursue, this will make any upgrade easier, in the long run.
+- Linting your existing VB6 code *shouldn't* break your existing code.  Be careful.  Go slowly.  But, in the end, you code should behave identically as to pre-linting.
 
 ## Linter Quality
 
