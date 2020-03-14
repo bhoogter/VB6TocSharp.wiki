@@ -23,4 +23,4 @@ There are some defaults in place, but the values you enter should save into an I
 
 ## Linter
 
-It is highly recommended that you
+It is recommended that you lint your code.  The [linter module](https://github.com/bhoogter/VB6TocSharp/wiki/Linter) is available in the top right of the main form.
