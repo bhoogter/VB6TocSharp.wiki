@@ -5,7 +5,7 @@ There are two modes for conversion:
 1. Convert a project
 2. Convert a File or set of files (modules, classes, forms).
 
-~[image](https://github.com/bhoogter/VB6TocSharp/blob/master/wiki/VB6Conv.png?raw=true)
+![image](https://github.com/bhoogter/VB6TocSharp/blob/master/wiki/VB6Conv.png?raw=true)
 
 ## Converting a Project
 
