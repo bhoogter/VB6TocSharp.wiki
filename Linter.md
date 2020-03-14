@@ -24,12 +24,12 @@ This will output lint messages only to a message box.  To output results to the 
 
 To lint an entire folder, type:
 
-> `?LintFolder("C:\Your\Folder\Path")
+> `?LintFolder("C:\Your\Folder\Path")`
 
 Additionally, you can lint individual types with:
-- ?LintModules
-- ?LintForms
-- ?LintClasses
+- `?LintModules`
+- `?LintForms`
+- `?LintClasses`
 
 ## Config
 
