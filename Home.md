@@ -10,7 +10,7 @@ The main VB6 project is `prj.vbp`.  You can either double click on this from a f
 
 Some things you will want to do to help you get started...
 
-- [Requirements](https://github.com/bhoogter/VB6TocSharp/wiki/Requirements) (do this first)
+- [Requirements](https://github.com/bhoogter/VB6TocSharp/wiki/Requirements) (Its required to install some MS Software)
 - [Project Configuration](https://github.com/bhoogter/VB6TocSharp/wiki/Configuration) (do this first)
 - [File Linting](https://github.com/bhoogter/VB6TocSharp/wiki/Linter) (Recommended, but optional)
 
