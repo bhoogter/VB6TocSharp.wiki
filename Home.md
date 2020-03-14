@@ -22,3 +22,5 @@ Once configured, you can use the converter out of the box, either in project or 
 All conversions are done on a 'per-file' basis, meaning, the conversion process is not project aware.  It is assumed the project is in good working order, compiles, and that any references to unknown functions or modules will simply "be there" when the entire project is converted.
 
 There are a few code libraries which we use to facilitate conversion.  These are only written out, along with project config and setup, when running the "ALL" feature.  It is recommended to run this at least once to get an idea of what is there.  On the other hand, there are no DLLs involved in this conversion.  A good 3rd party component library, however, might be useful, depending on how far down the process you go.
+
+The actual conversion wiki page is found [here](https://github.com/bhoogter/VB6TocSharp/wiki/Conversion)
