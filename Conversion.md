@@ -23,6 +23,12 @@ If you have already converted a file, and then manually edited the file afterwar
 
 So long this is near the top of the existing output file, this will prevent the output file from being overwritten by the next conversion.
 
+## Manual Support
+
+Manual support is also available through the Immediate Window through the following:
+
+> `?ConvertFile("<filename.bas>")`
+
 ## Support
 
 If you see something not converting right, and want to, feel free to submit an issue.
