@@ -24,3 +24,7 @@ All conversions are done on a 'per-file' basis, meaning, the conversion process 
 There are a few code libraries which we use to facilitate conversion.  These are only written out, along with project config and setup, when running the "ALL" feature.  It is recommended to run this at least once to get an idea of what is there.  On the other hand, there are no DLLs involved in this conversion.  A good 3rd party component library, however, might be useful, depending on how far down the process you go.
 
 The actual conversion wiki page is found [here](https://github.com/bhoogter/VB6TocSharp/wiki/Conversion).
+
+## Sample Conversion
+
+As an exmaple of capabilities, you can [Convert the Converter](https://github.com/bhoogter/VB6TocSharp/wiki/Example-Conversion).
