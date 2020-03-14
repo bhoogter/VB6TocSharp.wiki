@@ -17,4 +17,3 @@ Some things to be aware of in C# that we make use of (2017 version)
 - Extension Functions
     - You can add a function to a class without changing the class itself.  This is called an "Extension Function".  We use these.
     - We would have loved to use C#'s proposed ["Extension Properties"](https://github.com/dotnet/csharplang/issues/192), and saved a lot of conversion, but they were not available yet.
-- 
