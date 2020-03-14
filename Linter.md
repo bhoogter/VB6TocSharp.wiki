@@ -21,7 +21,8 @@ To ignore a file, use one of the following:
 
 To ignore linting (either completely or for a single rule) on a line, simply place the comment at the end of the line to ignore on.
 
-> `  Dim UnTypedVariable '@NO-LINT-TYPE` - Ignores the lack of a variable type.  But, of course, why not just declare it as a `Variant`?
+> `  Dim UnTypedVariable '@NO-LINT-TYPE` - Ignores the lack of a variable type.
+>     - But, of course, why not just declare it `As Variant`?
 
 ## Manual Linting
 
@@ -53,6 +54,10 @@ Why should you lint your code?  Why spend what could be considerable effort for 
     - Yes, it does take time, but it is worth it.
     - The good thing about this is, no matter what upgrade path you pursue, this will make any upgrade easier, in the long run.
     - Linting your existing VB6 code *shouldn't* break your existing code.  Be careful.  Go slowly.  But, in the end, you code should behave identically as to pre-linting.
+
+## Linter Quality
+
+This is not a fast linter.  It is merely a mostly functional one.  If you find errors in it, feel free to submit an issue and/or a code-segment which lints incorrectly.  It is by no means error-free, but it worked for out large project, ultimately.
 
 ## Project Config
 
