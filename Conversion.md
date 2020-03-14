@@ -5,6 +5,8 @@ There are two modes for conversion:
 1. Convert a project
 2. Convert a File or set of files (modules, classes, forms).
 
+~[image](https://github.com/bhoogter/VB6TocSharp/blob/master/wiki/VB6Conv.png?raw=true)
+
 ## Converting a Project
 
 Do this at least once.  Pick a temp directory.  What this will give you is a basic directory structure, and will also output our base class and helper function library.  You may or may not use all of these, but if you're wondering where some of our syntax comes from, there are simply a couple basic sets of functions, as well as library inclusions.
