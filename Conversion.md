@@ -13,7 +13,7 @@ Do this at least once.  Pick a temp directory.  What this will give you is a bas
 
 ## Converting a file
 
-Enter a filename, and click the Single File button.
+Enter a filename, and click the Single File button.  If the file is in the source directory, only the filename is required, otherwise, just enter the full path.
 
 ## Preventing re-conversion after edits in output file
 
