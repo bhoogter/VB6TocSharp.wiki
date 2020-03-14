@@ -9,3 +9,24 @@ In general, the code converter should run without it, but some rules, such as th
 ## Linter Configuration
 
 If you want to configure the linter, you can configure individual rules in the file `modLinter.LintAbbr()`, and follow the instructions in the comment there.  Ultimately, if the function return `""`, the rule is ignored.
+
+## Manual Linting
+
+The simplest way to use the linter is the manual way.  The GUI is mostly for visibility.
+
+To manually lint a file, in the Immediate window from the converter project, type:
+
+> `?LintFile("C:\path\to\yourfile.frm")`
+
+To lint an entire folder, type:
+
+> `?LintFolder("C:\Your\Folder\Path")
+
+Additionally, you can lint individual types with:
+- ?LintModules
+- ?LintForms
+- ?LintClasses
+
+## Config
+
+Be sure to Configure your project first.  Even when running from the Immediate Window, the configuration should be respected.
