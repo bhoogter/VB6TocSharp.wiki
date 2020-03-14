@@ -1,4 +1,4 @@
-# Example
+# Example Conversion
 
 As a novel proof-of-concept, you can point the converter at itself.
 
