@@ -14,6 +14,7 @@ Some things you will want to do to help you get started...
 - [This to consider](https://github.com/bhoogter/VB6TocSharp/wiki/Proscriptions-&-C%23-isms) (About C# mainly)
 - [Project Configuration](https://github.com/bhoogter/VB6TocSharp/wiki/Configuration) (do this first)
 - [File Linting](https://github.com/bhoogter/VB6TocSharp/wiki/Linter) (Recommended, but optional)
+- [How do I ...?](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-...%3F)
 
 ## Converting
 
