@@ -7,12 +7,25 @@ A quick reference scan is necessary to ensure improved conversion.
 Consider the following snippet in VB6:
 
 ```
-  Value = someObject.reference
+  Value = Reference
 ```
+
+`Reference` may be one of several things:
+- A local Variable
+- A local Function
+- A Control on the current form.
+- A Public Variable in another module
+- A Public Function in another module
+
+While the above code covers all of the above in VB6, C# requires parenthesis for function calls (and module name for calls to modules that haven't
+explicitly been referenced via `using`).  Additionally, if the `Reference` is a control, the default property must be appended to the reference (in most
+cases) which must in turn be based on the control type (another lookup in the ref list).
 
 ### Format
 
 Format is a colon delimited text file.  Colons are used instead of commas (,) because function signatures are stored in some cases (which contain commas) and this prevents value escaping.
+
+Speed was not the primary concern when choosing the format.  Rather, a light-weight, non-proprietary, easy to use, access, understand, inspect, and debug was the primary consideration.
 
 ### Layout
 
