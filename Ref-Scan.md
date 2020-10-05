@@ -21,6 +21,10 @@ While the above code covers all of the above in VB6, C# requires parenthesis for
 explicitly been referenced via `using`).  Additionally, if the `Reference` is a control, the default property must be appended to the reference (in most
 cases) which must in turn be based on the control type (another lookup in the ref list).
 
+Additionally, one must consider Forms.  Forms automatically have an instance created for them in VB6.  While you can create an instance of a form,
+the most typical use case is to simply reference the object and use the "default instance".  Since this doesn't exist in C#, a boilerplate variable 
+of `MyForm.instance` is automatically pre-pended to each form and included in the converted code.  References to forms, then, must have the `...instance...` inserted at the appropriate place.
+
 ### Format
 
 Format is a colon delimited text file.  Colons are used instead of commas (,) because function signatures are stored in some cases (which contain commas) and this prevents value escaping.
