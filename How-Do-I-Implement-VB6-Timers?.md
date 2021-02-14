@@ -33,6 +33,5 @@ That's it.
 
 The timer works more or less like the VB6 one.  Use Enabled and Interval to configure and control it.
 
-
-...
+See the extension class for implementation specifics.
 
