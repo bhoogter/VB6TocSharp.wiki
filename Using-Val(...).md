@@ -25,4 +25,5 @@ These should be substituted manually after conversion, as the converter can't te
 ## Rationale
 
 Rather than spend the time to attempt to deep dive and probably get the datatype wrong anyway, the converter will leave `Val(...)` calls alone.  If the C# compiler objects to the typing, due to stronger restrictions, simply use the appropriate replacement from above.
- 
+
+Again, our philosophy is to do 80%-90% of the work, not 100%.  We let the C# compiler find the issues, then it's usually obvious which type it needs.
