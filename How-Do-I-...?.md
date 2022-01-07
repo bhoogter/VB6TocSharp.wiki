@@ -6,4 +6,5 @@ Conversion Puzzles:
 - [Control Tags](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Work-Around-the-Lack-of-a-Tag-Property%3F)
 - [Timers](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Implement-VB6-Timers%3F)
 - [Val(...)](https://github.com/bhoogter/VB6TocSharp/wiki/Using-Val(...))
+- [ADODB](https://github.com/bhoogter/VB6TocSharp/wiki/ADODB)
 
