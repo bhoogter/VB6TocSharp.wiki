@@ -4,7 +4,7 @@ Various access methods are typically employed to access ADODB record sets.  Whil
 
 ## Field Access
 
-### `RS("FieldName")`
+### Field Accessor: `RS("FieldName")`
 
 By using a simple extension method, you can convert these fairly painlessly:
 
@@ -18,6 +18,13 @@ By using a simple extension method, you can convert these fairly painlessly:
 The above field reference typically would have to be converted as such:  `RS("FieldName")` becomes `RS.Fields["FieldName"].Value`.
 
 Using the above extension method to the ADODB Recordset object, you can do one edit:  `RS.Field("FieldName")`
+
+### Dictionary Access Operator: `RS!FieldName`
+
+While not as easy as converting the other syntax, the dictionary access operator can likewise be converted to `RS.Field("FieldName")`, but not in a 
+single-operation-per-instance manner, as with above.
+
+Consider changing the dictionary access operator to the field accessor pattern in the linting stage since they are interchangeable, and the `!` syntax does not have any representation in other languages.
 
 ## Remarks
 
