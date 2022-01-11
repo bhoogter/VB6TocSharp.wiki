@@ -1,6 +1,8 @@
+# How Do I...?
+
 The following list is a list of common questions about how to convert specific patterns.  If you don't see yours, feel free to ask.
 
-Conversion Puzzles:
+## Conversion Puzzles:
 
 - [Control Arrays](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Implement-Control-Arrays-(without-or-without-dynamic-loading))
 - [Control Tags](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Work-Around-the-Lack-of-a-Tag-Property%3F)
@@ -8,3 +10,10 @@ Conversion Puzzles:
 - [Val(...)](https://github.com/bhoogter/VB6TocSharp/wiki/Using-Val(...))
 - [ADODB Field Access](https://github.com/bhoogter/VB6TocSharp/wiki/ADODB)
 
+## Workable Workarounds
+
+The `extras` folder contains a few viable work-arounds to some common problems:
+
+- [Recordset](https://github.com/bhoogter/VB6TocSharp/extras/Recordset.cs) - Gives you much of the ADODB feel without changing too much.
+- [FixedWidthRecord](https://github.com/bhoogter/VB6TocSharp/extras/FixedWidthRecord.cs) - A stand-in mapper to handle any 'fixed-length' records, common to VB6.
+- [CsvRecord.cs](https://github.com/bhoogter/VB6TocSharp/extras/FixedWidthRecord.cs) - Built from the same base as the `FixedWidthRecord`, provides a common interface to read/write CSV files.
