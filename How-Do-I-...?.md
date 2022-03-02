@@ -8,6 +8,7 @@ The following list is a list of common questions about how to convert specific p
 - [Control Tags](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Work-Around-the-Lack-of-a-Tag-Property%3F)
 - [Timers](https://github.com/bhoogter/VB6TocSharp/wiki/How-Do-I-Implement-VB6-Timers%3F)
 - [Val(...)](https://github.com/bhoogter/VB6TocSharp/wiki/Using-Val(...))
+- [VB6 File Access](https://github.com/bhoogter/VB6TocSharp/wiki/VB6-File-Access)
 - [ADODB Field Access](https://github.com/bhoogter/VB6TocSharp/wiki/ADODB)
 
 ## Workable Workarounds
