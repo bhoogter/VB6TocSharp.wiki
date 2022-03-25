@@ -13,7 +13,7 @@ The following list is a list of common questions about how to convert specific p
 
 ## Workable Workarounds
 
-The `extras` folder contains a few viable work-arounds to some common problems:
+The [Extras](https://github.com/bhoogter/VB6TocSharp/blob/master/extras) folder contains a few viable work-arounds to some common problems:
 
 - [Recordset.cs](https://github.com/bhoogter/VB6TocSharp/blob/master/extras/Recordset.cs) - Gives you much of the ADODB feel without changing too much.  Also can be customized to extend.
 - [FixedWidthRecord.cs](https://github.com/bhoogter/VB6TocSharp/blob/master/extras/FixedWidthRecord.cs) - A stand-in mapper to handle any 'fixed-length' records, common to VB6.
