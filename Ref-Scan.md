@@ -39,6 +39,7 @@ Possible Conversions are:
 
 - For functions:  `Value = Reference()`
 - For enums: `Value = EnumName.Reference`
+- For controls (local or referenced):  `Value = Reference.DefaultProperty` // < -- Well-known `DefaultProperty` names can be configured in the `modControlProperties.bas` module.
 - For most others:  `Value = Reference`
 
 So, while most of VB6 can be converted without any knowledge of the larger program context, unqualified identifiers need to be interpreted and translated based on the appropriate type.  While this is certainly not perfect in this implementation, it is deemed reasonable that some is better than none.
