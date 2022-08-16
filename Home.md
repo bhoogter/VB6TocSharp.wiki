@@ -28,4 +28,4 @@ The actual conversion wiki page is found [here](https://github.com/bhoogter/VB6T
 
 ## Sample Conversion
 
-As an exmaple of capabilities, you can [Convert the Converter](https://github.com/bhoogter/VB6TocSharp/wiki/Example-Conversion).
+As an example of capabilities, you can [Convert the Converter](https://github.com/bhoogter/VB6TocSharp/wiki/Example-Conversion).
